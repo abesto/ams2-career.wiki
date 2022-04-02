@@ -18,7 +18,7 @@ Your progress in the discipline for the selected race is shown on the main page.
 
 ![image](https://user-images.githubusercontent.com/59982/161379920-1073966f-8205-49ca-905b-906e8e8bded3.png)
 
-You can also see your progress in all disciplines by clicking the Career button in the top bar.
+You can also see your progress in all disciplines by clicking the Career button in the top bar. On that page you can also see the history of all your races. The Career page also contains a red button to reset your career progress, should you wish to start over.
 
 # Setting up a Race
 
