@@ -8,6 +8,8 @@ First, on the left you'll select the race you want to take part in. The availabl
 * _Classes_: these are the same car classes you can see in AMS2. When setting up a race, you should set your opponents to be from this class.
 * _Disciplines_: this concept doesn't exist in AMS2. Some examples are "Open Wheel", and "GT".
 
+Appropriate tracks are selected for each car class to race on. (Though that list is manually curated; let us know if you see something weird!)
+
 # Progression
 
 You progress through your simulated racing career by finishing races. Depending on your results, this earns you XP in various _disciplines_. Each discipline has a number of ranks, with the highest rank being A, going down through B, C, and so on. In each _rank_, you have access to a set of _classes_.
