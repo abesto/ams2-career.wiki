@@ -1,4 +1,4 @@
-Issues, ideas, discussions, and feature requests are all handled through GitHub. Even though a big chunk of the features of GitHub are aimed at developers, you can use these features just fine, regardless of your familiarity with code. All you need is a free GitHub account, which you can create at https://github.com/join.
+Issues, ideas, discussions, and feature requests are all handled through GitHub. Even though a big chunk of the features of GitHub are aimed at developers, you can use the discussion / issues features just fine, regardless of your familiarity with code. All you need is a free GitHub account, which you can create at https://github.com/join.
 
 You can then
 
