@@ -1,4 +1,4 @@
-You'll mainly use the main page of the app.
+You'll mainly use the **_Go Racing_** page of the app.
 
 ![image](https://user-images.githubusercontent.com/59982/161379388-9e152011-898f-41b3-9ddd-b9832cd563ec.png)
 
